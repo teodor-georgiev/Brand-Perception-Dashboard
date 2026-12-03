@@ -1,0 +1,4 @@
+import type {ReactNode} from 'react';
+export function Panel({title,subtitle,children}:{title:string;subtitle?:string;children:ReactNode}){return <section className="panel"><h2>{title}</h2>{subtitle&&<p className="sub">{subtitle}</p>}{children}</section>}
+export function Select({label,value,onChange,options}:{label:string;value:string;onChange:(v:string)=>void;options:(string|[string,string])[]}){return <label className="filter"><span>{label}</span><select value={value} onChange={e=>onChange(e.target.value)}>{options.map(o=>{const [v,l]=typeof o==='string'?[o,o]:o;return <option value={v} key={v}>{l}</option>})}</select></label>}
+export function Table({headers,rows}:{headers:string[];rows:ReactNode[][]}){return <div className="table-scroll"><table><thead><tr>{headers.map(h=><th key={h}>{h}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{r.map((v,j)=><td key={j}>{v??'—'}</td>)}</tr>)}</tbody></table></div>}

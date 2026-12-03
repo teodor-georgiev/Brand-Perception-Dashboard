@@ -1,0 +1,3 @@
+# BrandScope React migration
+React 19 / Vite / TypeScript / Tailwind 4 / shadcn Button / Radix Dialog / Arquero CSV parser / Plotly 3.3.1 CDN. Static-only, no backend. npm install; npm test; npm run build; npm run e2e (installed Chrome). Vite base ./ supports a subdirectory on GitHub Pages. Historical monthly snapshot and reported tables from v4; full original survey CSV pinned to a0e48cb5c005154705b436f434617a1c34c20026. Daily/weekly reported results are not recalculated. V4 remains at the root until parity verified.
+Button adapted from shadcn/ui (MIT), blob e3345d985d14c33e3cb9d8c45cf973807326c944: https://github.com/shadcn-ui/ui/blob/main/apps/v4/registry/new-york-v4/ui/button.tsx .
